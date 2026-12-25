@@ -1,0 +1,232 @@
+{
+    "menu": [
+        {
+            "code": "101",
+            "name": "Paneer Tikka Angara",
+            "category": "Starters",
+            "price": 260.0,
+            "is_veg": true
+        },
+        {
+            "code": "102",
+            "name": "Crispy Corn Salt & Pepper",
+            "category": "Starters",
+            "price": 210.0,
+            "is_veg": true
+        },
+        {
+            "code": "103",
+            "name": "Veg Spring Rolls (6 pcs)",
+            "category": "Starters",
+            "price": 190.0,
+            "is_veg": true
+        },
+        {
+            "code": "104",
+            "name": "Tandoori Chicken Tikka",
+            "category": "Starters",
+            "price": 320.0,
+            "is_veg": false
+        },
+        {
+            "code": "105",
+            "name": "Chilli Garlic Chicken Wings",
+            "category": "Starters",
+            "price": 290.0,
+            "is_veg": false
+        },
+        {
+            "code": "201",
+            "name": "Paneer Butter Masala",
+            "category": "Main Course",
+            "price": 340.0,
+            "is_veg": true
+        },
+        {
+            "code": "202",
+            "name": "Dal Makhani Handi",
+            "category": "Main Course",
+            "price": 280.0,
+            "is_veg": true
+        },
+        {
+            "code": "203",
+            "name": "Shahi Kadhai Paneer",
+            "category": "Main Course",
+            "price": 350.0,
+            "is_veg": true
+        },
+        {
+            "code": "204",
+            "name": "Butter Chicken Delicacy",
+            "category": "Main Course",
+            "price": 420.0,
+            "is_veg": false
+        },
+        {
+            "code": "205",
+            "name": "Dum Handi Chicken Biryani",
+            "category": "Main Course",
+            "price": 380.0,
+            "is_veg": false
+        },
+        {
+            "code": "206",
+            "name": "Creamy Alfredo Pasta",
+            "category": "Main Course",
+            "price": 310.0,
+            "is_veg": true
+        },
+        {
+            "code": "301",
+            "name": "Butter Garlic Naan",
+            "category": "Breads",
+            "price": 65.0,
+            "is_veg": true
+        },
+        {
+            "code": "302",
+            "name": "Tandoori Roti (Wheat)",
+            "category": "Breads",
+            "price": 35.0,
+            "is_veg": true
+        },
+        {
+            "code": "303",
+            "name": "Jeera Rice Bowl",
+            "category": "Rice",
+            "price": 160.0,
+            "is_veg": true
+        },
+        {
+            "code": "401",
+            "name": "Warm Gulab Jamun (2 pcs)",
+            "category": "Desserts",
+            "price": 110.0,
+            "is_veg": true
+        },
+        {
+            "code": "402",
+            "name": "Sizzling Chocolate Brownie",
+            "category": "Desserts",
+            "price": 180.0,
+            "is_veg": true
+        },
+        {
+            "code": "501",
+            "name": "Cold Coffee with Ice Cream",
+            "category": "Beverages",
+            "price": 140.0,
+            "is_veg": true
+        },
+        {
+            "code": "502",
+            "name": "Fresh Mint Mojito / Soda",
+            "category": "Beverages",
+            "price": 120.0,
+            "is_veg": true
+        },
+        {
+            "code": "503",
+            "name": "Sweet Punjabi Mango Lassi",
+            "category": "Beverages",
+            "price": 95.0,
+            "is_veg": true
+        }
+    ],
+    "tables": [
+        {
+            "table_no": 1,
+            "capacity": 2,
+            "status": "Occupied",
+            "customer_name": "2",
+            "checkin_time": "12:27 PM",
+            "orders": []
+        },
+        {
+            "table_no": 2,
+            "capacity": 2,
+            "status": "Vacant",
+            "customer_name": "",
+            "checkin_time": "",
+            "orders": []
+        },
+        {
+            "table_no": 3,
+            "capacity": 4,
+            "status": "Vacant",
+            "customer_name": "",
+            "checkin_time": "",
+            "orders": []
+        },
+        {
+            "table_no": 4,
+            "capacity": 4,
+            "status": "Vacant",
+            "customer_name": "",
+            "checkin_time": "",
+            "orders": []
+        },
+        {
+            "table_no": 5,
+            "capacity": 4,
+            "status": "Vacant",
+            "customer_name": "",
+            "checkin_time": "",
+            "orders": []
+        },
+        {
+            "table_no": 6,
+            "capacity": 6,
+            "status": "Vacant",
+            "customer_name": "",
+            "checkin_time": "",
+            "orders": []
+        },
+        {
+            "table_no": 7,
+            "capacity": 6,
+            "status": "Vacant",
+            "customer_name": "",
+            "checkin_time": "",
+            "orders": []
+        },
+        {
+            "table_no": 8,
+            "capacity": 8,
+            "status": "Vacant",
+            "customer_name": "",
+            "checkin_time": "",
+            "orders": []
+        }
+    ],
+    "sales": [
+        {
+            "bill_id": "BILL-TEST-VERIFY",
+            "timestamp": "2026-09-16 12:23:00",
+            "table_no": 3,
+            "customer": "Simran",
+            "subtotal": 860.0,
+            "discount": 86.0,
+            "coupon": "WELCOME10",
+            "gst": 38.7,
+            "service_charge": 38.7,
+            "net_total": 851.4,
+            "payment_mode": "Cash",
+            "items": [
+                {
+                    "code": "101",
+                    "name": "Paneer Tikka Angara",
+                    "quantity": 2,
+                    "rate": 260.0
+                },
+                {
+                    "code": "201",
+                    "name": "Paneer Butter Masala",
+                    "quantity": 1,
+                    "rate": 340.0
+                }
+            ]
+        }
+    ]
+}
